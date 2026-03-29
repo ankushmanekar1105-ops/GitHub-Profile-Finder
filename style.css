@@ -1,0 +1,138 @@
+* {
+    padding: 0;
+    margin: 0;
+    border: none;
+}
+
+body {
+    background-color: rgb(208, 227, 243);
+    box-sizing: border-box;
+
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 20px;
+}
+
+.dark-mode-toggle {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 60px;
+    height: 34px;
+}
+
+.checkbox {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.4s;
+    border-radius: 34px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #2196F3;
+}
+
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+
+#search {
+    width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+    border-radius: 1em;
+    padding: 5px;
+    margin: 5px;
+    text-align: center;
+    border-radius: 10px solid rgb(130, 107, 107);
+
+}
+
+img {
+    border-radius: 50%;
+    margin: 20px 0;
+    image-rendering: auto;
+}
+
+#results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    text-align: center;
+
+
+}
+
+.profile {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    text-align: start;
+    padding: 0 20px;
+    gap: 5px;
+}
+
+button {
+    width: 80px;
+    height: 40px;
+    border-radius: 20%;
+    padding: 5px 10px;
+    background-color: rgba(233, 192, 254, 0.723);
+    font-size: large;
+    font-weight: 700;
+}
+
+#search:hover {
+    transition: 300ms;
+    border: 3px, solid, rgba(83, 119, 149, 0.752);
+    box-shadow: 5px 5px 5px rgba(55, 141, 175, 0.732);
+}
+
+img:hover {
+    transition: 500ms;
+    border: 5px, solid, rgba(243, 169, 239, 0.826);
+}
+
+.profile h3 :hover {
+    transform: translateZ(5px);
+}
+
+.slider:hover {
+    transition: 350ms;
+    background-color: rgb(130, 107, 107);
+    box-shadow: 3px 3px 5px rgba(55, 141, 175, 0.732);
+}
+
+button:hover {
+    transition: 300ms;
+    background-color: rgb(130, 107, 107);
+    box-shadow: 3px 3px 5px rgba(55, 141, 175, 0.732);
+}
